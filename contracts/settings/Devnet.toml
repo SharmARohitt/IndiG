@@ -1,0 +1,16 @@
+[network]
+name = "devnet"
+node_rpc_address = "http://localhost:20443"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "step web quiz rare science prosper also math hand opinion vote guilt slice nest year scan design bulk hen survey dog toy about achieve"
+balance = 100000000000000
+
+[accounts.wallet_1]
+mnemonic = "step web quiz rare science prosper also math hand opinion vote guilt slice nest year scan design bulk hen survey dog toy about achieve"
+balance = 100000000000000
+
+[accounts.wallet_2]
+mnemonic = "step web quiz rare science prosper also math hand opinion vote guilt slice nest year scan design bulk hen survey dog toy about achieve"
+balance = 100000000000000
